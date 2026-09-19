@@ -121,9 +121,6 @@ fastfetch
 
 # include the script to handle the API keys for Deepseek and kimi-code
 
-source ~/.api-keys.sh
-
-
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/abdulaziz/.lmstudio/bin"
 # End of LM Studio CLI section
@@ -133,4 +130,10 @@ export STM32CubeMX_PATH=/Applications/STMicroelectronics/STM32CubeMX.app/Content
 # kimi-code
 export PATH="/Users/abdulaziz/.kimi-code/bin:$PATH"
 
+export PATH="/Users/abdulaziz/.local/bin:$PATH"
+
 [ -f "/Users/abdulaziz/.ghcup/env" ] && . "/Users/abdulaziz/.ghcup/env" # ghcup-env
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion

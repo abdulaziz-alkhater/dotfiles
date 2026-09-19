@@ -1,9 +1,14 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "9a52857"
-hash = "4fccaaf10c36dc2466e2438a386ff017"
+rev = "f703392"
+hash = "b95f898e6dc60b52edbc415952e14395"
 
 [[flavor.deps]]
 use = "kalidyasin/yazi-flavors:tokyonight-night"
-rev = "fa19b40"
-hash = "648270973268682226755084692d6dfc"
+rev = "bfd1b37"
+hash = "f9d70de81ed3b4ed309411f65b7c6f25"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "20b47bf"
+hash = "ce320f877fe709b189433941aba747c4"

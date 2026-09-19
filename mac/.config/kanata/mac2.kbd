@@ -5,6 +5,7 @@
 ;; (defcfg)
 
 (defsrc
+  fn
   f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12
   caps a s d f j k l ;
 )
@@ -15,6 +16,7 @@
 )
 
 (defalias
+  fn-layer (layer-while-held fn)
   caps-mod(tap-hold $tap-time $hold-time esc lctl)
   a-mod(tap-hold $tap-time $hold-time a lalt)
   s-mod(tap-hold $tap-time $hold-time s lmet)
@@ -28,8 +30,17 @@
 )
 
 (deflayer base
+  @fn-layer
   brdown brup mctl sls dtn dnd prev pp next mute voldwn volu
   @caps-mod
   @a-mod @s-mod @d-mod @f-mod
   @j-mod @k-mod @l-mod @;-mod
+)
+
+(deflayer fn
+  _
+  f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12
+  _
+  _ _ _ _
+  _ _ _ _
 )
