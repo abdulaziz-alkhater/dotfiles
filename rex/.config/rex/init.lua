@@ -1,0 +1,8 @@
+rex.bind("ctrl+space>ctrl+space", "pane.send_key", { key = "ctrl+space" })
+rex.bind("ctrl+alt+right", "pane.resize", { amount = 5, direction = "right" })
+rex.bind("ctrl+alt+left", "pane.resize", { amount = 5, direction = "left" })
+rex.bind("ctrl+alt+down", "pane.resize", { amount = 5, direction = "down" })
+rex.bind("ctrl+alt+up", "pane.resize", { amount = 5, direction = "up" })
+rex.bind("ctrl+space>'", "pane.split", { direction = "down" })
+rex.bind("ctrl+space>;", "pane.split", { direction = "right" })
+rex.bind("f11", "client.window.fullscreen.toggle")

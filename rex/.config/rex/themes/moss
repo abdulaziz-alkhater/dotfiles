@@ -1,0 +1,27 @@
+# Moss — dark Evergreen background with warm earth-tone accents.
+# Source of truth: kitty moss.conf / opencode themes/moss.json
+# Evergreen bg #0e2009 · Sand Dune fg #e6e1c5
+name=Moss
+background=#0e2009
+foreground=#e6e1c5
+cursor-color=#ae9184
+cursor-text=#0e2009
+selection-background=#1d3a13
+selection-foreground=#e6e1c5
+url-color=#7fa3b2
+palette=0=#0a1606
+palette=1=#754043
+palette=2=#727359
+palette=3=#8b6220
+palette=4=#598392
+palette=5=#824c71
+palette=6=#ae9184
+palette=7=#d4cb92
+palette=8=#4a4b3a
+palette=9=#cc0000
+palette=10=#d4cb92
+palette=11=#c98f2e
+palette=12=#7fa3b2
+palette=13=#b07a9d
+palette=14=#d9c6b8
+palette=15=#e6e1c5

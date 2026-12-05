@@ -1,0 +1,30 @@
+# Blade Runner 2049 — neon cyan on deep petrol blue.
+# Source of truth: Zed extension "blade-runner-2049"
+# (~/Library/Application Support/zed/extensions/installed/blade-runner-2049/themes/blade-runner-2049.json,
+#  theme "Blade Runner 2049 Dark User Imput" — terminal section).
+# Base bg #001F1F (Zed editor background, matches the opencode TUI base) ·
+# Terminal fg #05F283 · Neon cyan #00FFE5 · Bone #FFE5B4
+name=Blade Runner 2049
+background=#001F1F
+foreground=#05F283
+cursor-color=#00FFB7
+cursor-text=#001F1F
+selection-background=#004C3D
+selection-foreground=#FFE5B4
+url-color=#4DFFBD
+palette=0=#21222c
+palette=1=#FFD700
+palette=2=#1AFFA3
+palette=3=#FFDAB9
+palette=4=#9580FF
+palette=5=#00CC99
+palette=6=#4DFFBD
+palette=7=#FFE5B4
+palette=8=#919cBB
+palette=9=#FF6E6E
+palette=10=#69FF94
+palette=11=#FFFFA5
+palette=12=#D6ACFF
+palette=13=#FF92DF
+palette=14=#A4FFFF
+palette=15=#FFFFFF

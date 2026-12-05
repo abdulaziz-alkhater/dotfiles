@@ -89,7 +89,6 @@ set -o vi
 # Aliases
 alias ls='ls --color'
 alias vim="nvim"
-alias y="yazi"
 alias ls="eza --icons=always"
 alias ll="eza -l --icons=always"
 alias la="eza -a --icons=always"
@@ -137,3 +136,6 @@ export PATH="/Users/abdulaziz/.local/bin:$PATH"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+export TERM=xterm-256color
+export LC_ALL=en_US.UTF-8
+export LANG=en_US.UTF-8

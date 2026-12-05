@@ -1,2 +1,12 @@
 [mgr]
 show_hidden = true
+
+[opener]
+markdown = [
+	{ run = 'leaf %s', block = true, desc = "Leaf" },
+]
+
+[open]
+prepend_rules = [
+	{ url = "*.md", use = "markdown" },
+]

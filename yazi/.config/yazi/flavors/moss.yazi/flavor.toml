@@ -1,0 +1,209 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+
+# Moss — dark Evergreen background with warm earth-tone accents.
+# Evergreen bg #0e2009 · Sand Dune fg #e6e1c5
+
+# : Manager {{{
+
+[mgr]
+cwd = { fg = "#ae9184" }
+
+# Hovered
+hovered         = { fg = "#f2efdd", bg = "#1d3a13" }
+preview_hovered = { underline = true }
+
+# Find
+find_keyword  = { fg = "#c98f2e", bold = true, italic = true, underline = true }
+find_position = { fg = "#b07a9d", bg = "reset", bold = true, italic = true }
+
+# Marker
+marker_copied   = { fg = "#d4cb92", bg = "#d4cb92" }
+marker_cut      = { fg = "#F1502F", bg = "#F1502F" }
+marker_marked   = { fg = "#7fa3b2", bg = "#7fa3b2" }
+marker_selected = { fg = "#c98f2e", bg = "#c98f2e" }
+
+# Count
+count_copied   = { fg = "#0e2009", bg = "#d4cb92" }
+count_cut      = { fg = "#0e2009", bg = "#F1502F" }
+count_selected = { fg = "#0e2009", bg = "#c98f2e" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#727359" }
+
+# Highlighting (syntect theme of preview pane)
+syntect_theme = ""
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+active   = { fg = "#0e2009", bg = "#7fa3b2", bold = true }
+inactive = { fg = "#7fa3b2", bg = "#0a1606" }
+
+# : }}}
+
+
+# : Mode {{{
+
+[mode]
+
+normal_main = { fg = "#0e2009", bg = "#7fa3b2", bold = true }
+normal_alt  = { fg = "#7fa3b2", bg = "#0a1606" }
+
+# Select mode
+select_main = { fg = "#0e2009", bg = "#ae9184", bold = true }
+select_alt  = { fg = "#ae9184", bg = "#0a1606" }
+
+# Unset mode
+unset_main = { fg = "#0e2009", bg = "#d9c6b8", bold = true }
+unset_alt  = { fg = "#d9c6b8", bg = "#0a1606" }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+# Permissions
+perm_sep   = { fg = "#727359" }
+perm_type  = { fg = "#7fa3b2" }
+perm_read  = { fg = "#c98f2e" }
+perm_write = { fg = "#F1502F" }
+perm_exec  = { fg = "#d4cb92" }
+
+# Progress
+progress_label  = { fg = "#f2efdd", bold = true }
+progress_normal = { fg = "#d4cb92", bg = "#1d3a13" }
+progress_error  = { fg = "#0e2009", bg = "#F1502F" }
+
+# : }}}
+
+
+# : Pick {{{
+
+[pick]
+border   = { fg = "#7fa3b2" }
+active   = { fg = "#b07a9d", bold = true }
+inactive = {}
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+border   = { fg = "#7fa3b2" }
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+# : }}}
+
+
+# : Completion {{{
+
+[cmp]
+border = { fg = "#7fa3b2" }
+
+# : }}}
+
+
+# : Tasks {{{
+
+[tasks]
+border  = { fg = "#7fa3b2" }
+title   = {}
+hovered = { fg = "#b07a9d", bold = true }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+border          = { fg = "#7fa3b2" }
+cand            = { fg = "#d4cb92" }
+rest            = { fg = "#727359" }
+desc            = { fg = "#b07a9d" }
+separator       = "  "
+separator_style = { fg = "#4a4b3a" }
+
+# : }}}
+
+
+# : Help {{{
+
+[help]
+on      = { fg = "#d4cb92" }
+run     = { fg = "#b07a9d" }
+hovered = { reversed = true, bold = true }
+footer  = { fg = "#0e2009", bg = "#e6e1c5" }
+
+# : }}}
+
+
+# : Spotter {{{
+
+[spot]
+border   = { fg = "#7fa3b2" }
+title    = { fg = "#7fa3b2" }
+tbl_col  = { fg = "#d4cb92" }
+tbl_cell = { fg = "#b07a9d", bg = "#1d3a13" }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "#d4cb92" }
+title_warn  = { fg = "#c98f2e" }
+title_error = { fg = "#F1502F" }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#ae9184" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#c98f2e" },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#b07a9d" },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#d4cb92" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#727359" },
+	# Fallback
+	{ url = "*", fg = "#e6e1c5" },
+	{ url = "*/", fg = "#7fa3b2" },
+]
+
+# : }}}
+
+[icon]
+
+conds = [
+	# Special files
+	{ if = "orphan", text = "", fg = "#F1502F" },
+	{ if = "link", text = "", fg = "#727359" },
+	{ if = "block", text = "", fg = "#d9c6b8" },
+	{ if = "char", text = "", fg = "#d9c6b8" },
+	{ if = "fifo", text = "", fg = "#d9c6b8" },
+	{ if = "sock", text = "", fg = "#d9c6b8" },
+	{ if = "sticky", text = "", fg = "#d9c6b8" },
+	{ if = "dummy", text = "", fg = "#F1502F" },
+
+	# Fallback
+	{ if = "dir & hovered", text = "", fg = "#7fa3b2" },
+	{ if = "dir", text = "", fg = "#7fa3b2" },
+	{ if = "exec", text = "", fg = "#d4cb92" },
+	{ if = "!dir", text = "", fg = "#e6e1c5" },
+]
