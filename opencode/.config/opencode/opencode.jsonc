@@ -26,27 +26,19 @@
     }
   },
   "provider": {
-    "lmstudio": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "LM Studio (mustafar)",
-      "options": {
-        "baseURL": "http://mustafar.bbk:1234/v1"
-      },
-      "models": {
-        "qwen3.8-27b": {
-          "name": "Qwen3.8-27b"
-        }
-      }
-    },
     "lmstudio-terminus": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "LM Studio (terminus)",
       "options": {
-        "baseURL": "http://terminus.bbk:1234/v1"
+        "baseURL": "http://terminus.mermaid-alnair.ts.net:1234/v1"
       },
       "models": {
         "qwen/qwen3.8-27b": {
           "name": "Qwen3.8-27b"
+        },
+        "codestral-22b-v0.1@6bit": {
+          "name": "Codestral 22B (6bit)",
+          "tool_call": true
         }
       }
     },
@@ -54,7 +46,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "LM Studio (aldhani)",
       "options": {
-        "baseURL": "http://aldhani.akk:5000/v1"
+        "baseURL": "http://aldhani.mermaid-alnair.ts.net:5000/v1"
       },
       "models": {
         "qwen3.8-27b": {
@@ -96,8 +88,7 @@
       "name": "Radiance (local GPU)",
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "baseURL": "http://mustafar.bbk:8000/v1",
-        "apiKey": "{env:RADIANCE_API_KEY}"
+        "baseURL": "http://mustafar.mermaid-alnair.ts.net:8000/v1"
       },
       "models": {
         "qwen3.8-27b": {
@@ -107,6 +98,37 @@
             "input": [
               "text",
               "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          }
+        },
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B A3B (Radiance)",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "none",
+                "minimal",
+                "low",
+                "high",
+                "xhigh"
+              ]
+            },
+            "input": [
+              "text",
+              "image",
+              "video"
             ],
             "output": [
               "text"
@@ -137,6 +159,77 @@
           },
           "limit": {
             "context": 200000,
+            "output": 32768
+          }
+        }
+      }
+    },
+    "omlx": {
+      "name": "oMLX (helicon)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://helicon.mermaid-alnair.ts.net:8000/v1"
+      },
+      "models": {
+        "qwen3.8-27b": {
+          "modelID": "Qwen3.8-27B-MLX-8bit",
+          "name": "Qwen3.8 27B (oMLX)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "qwen3.8-27b-4bit": {
+          "modelID": "Jundot--Qwen3.8-27B-oQ4e-mtp",
+          "name": "Qwen3.8 27B 4bit (oMLX)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "glm-4.7-flash": {
+          "modelID": "GLM-4.7-Flash-MLX-8bit",
+          "name": "GLM-4.7 Flash (oMLX)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 202752,
             "output": 32768
           }
         }

@@ -10,6 +10,7 @@
       <string>/Users/abdulaziz/.cargo/bin/kanata</string>
         <string>-c</string>
         <string>/Users/abdulaziz/.config/kanata/mac2.kbd</string>
+        <string>--no-wait</string>
     </array>
 
     <key>RunAtLoad</key>
