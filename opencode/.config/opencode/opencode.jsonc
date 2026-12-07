@@ -357,7 +357,7 @@
           }
         },
         "qwen27-q4": {
-          "name": "Qwen3.8 27B Q4 (Gufo)",
+          "name": "Qwen3.8-27B-4bit (Gufo)",
           "capabilities": {
             "tools": true,
             "input": [
