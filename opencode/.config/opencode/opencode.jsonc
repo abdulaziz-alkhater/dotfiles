@@ -262,6 +262,48 @@
             "context": 262144,
             "output": 32768
           }
+        },
+        "qwen3.8-27b": {
+          "modelID": "Qwen3.8-27B-oQ4e-mtp",
+          "name": "Qwen3.8 27B 4bit (Splash via oMLX)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "inkling-2-mini": {
+          "modelID": "Inkling-2-Mini-oQ4e-mtp",
+          "name": "Inkling 2 Mini (Splash via oMLX)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
         }
       }
     }
