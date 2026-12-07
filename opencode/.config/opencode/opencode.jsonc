@@ -306,6 +306,117 @@
           }
         }
       }
+    },
+    "gufo": {
+      "name": "Gufo (Trantor)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://trantor.mermaid-alnair.ts.net:8000/v1",
+        // llama-swap holds the request while gufo cold-loads up to ~112 GB
+        // from NVMe; default 5-min header timeout is too tight for that.
+        "headerTimeout": 900000
+      },
+      "models": {
+        "flash-next": {
+          "name": "Qwen3.8 Flash-Next Q4 (Gufo)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 32768,
+            "output": 16384
+          }
+        },
+        "deepseek4": {
+          "name": "DeepSeek V4 Flash (Gufo)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 32768,
+            "output": 16384
+          }
+        },
+        "qwen27-q4": {
+          "name": "Qwen3.8 27B Q4 (Gufo)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 32768,
+            "output": 16384
+          }
+        },
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B-A3B Q4 (Gufo)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 32768,
+            "output": 16384
+          }
+        },
+        "inkling-2-mini": {
+          "name": "Inkling 2 Mini Q4 (Gufo)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 16384
+          }
+        }
+      }
     }
   }
 }
