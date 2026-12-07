@@ -1,0 +1,99 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "edit_predictions": {
+    "open_ai_compatible_api": {
+      "prompt_format": "codestral",
+      "model": "codestral-22b-v0.1@6bit",
+      "api_url": "http://terminus.mermaid-alnair.ts.net:1234/v1/completions"
+    },
+    "provider": "open_ai_compatible_api"
+  },
+  "agent": {
+    "default_model": {
+      "provider": "Alibaba Token Plan",
+      "model": "qwen4-max",
+      "enable_thinking": false
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "language_models": {
+    "lmstudio": {
+      "api_url": "http://terminus.bbk:1234/v1"
+    },
+    "openai_compatible": {
+      "Radiance (Mustafar)": {
+        "api_url": "http://mustafar.mermaid-alnair.ts.net:8000/v1",
+        "available_models": [
+          { "name": "qwen4-35b-a3b", "display_name": "Qwen4 35B A3B", "max_tokens": 200000, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "qwen4-35b-a3b-iq8r", "display_name": "Qwen4 35B A3B (IQ8R)", "max_tokens": 200000, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "qwen3.8-27b", "display_name": "Qwen3.8 27B", "max_tokens": 262144 },
+          { "name": "flashnext", "display_name": "Qwen3.8 Flash-Next", "max_tokens": 262144 },
+          { "name": "inkling-2-mini", "display_name": "Inkling 2 Mini", "max_tokens": 1048576 },
+          { "name": "minicpm5-2b", "display_name": "MiniCPM5 2B", "max_tokens": 32768 },
+          { "name": "d1-3b", "display_name": "D1 3B", "max_tokens": 32768 }
+        ]
+      },
+      "Gufo (Trantor)": {
+        "api_url": "http://trantor.mermaid-alnair.ts.net:8000/v1",
+        "available_models": [
+          { "name": "deepseek4", "display_name": "DeepSeek V4 Flash (DSpark)", "max_tokens": 32768 },
+          { "name": "qwen4-35b-a3b", "display_name": "Qwen4 35B A3B Q4 (MTP)", "max_tokens": 32768 }
+        ]
+      },
+      "omlx (Aldhani)": {
+        "api_url": "http://aldhani.mermaid-alnair.ts.net:8000/v1",
+        "available_models": [
+          { "name": "mlx-community--Qwen4-35B-A3B-4bit", "display_name": "Qwen4 35B A3B 4bit", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "Qwen3.8-27B-oQ4e-mtp", "display_name": "Qwen3.8 27B", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "Inkling-2-Mini-oQ4e-mtp", "display_name": "Inkling 2 Mini", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } }
+        ]
+      },
+      "omlx (Helicon)": {
+        "api_url": "http://helicon.mermaid-alnair.ts.net:8000/v1",
+        "available_models": [
+          { "name": "Qwen3.8-27B-MLX-8bit", "display_name": "Qwen3.8 27B 8bit", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "Jundot--Qwen3.8-27B-oQ4e-mtp", "display_name": "Qwen3.8 27B", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "Jundot--Qwen3.8-Flash-Next-oQ4e-mtp", "display_name": "Qwen3.8 Flash-Next", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "NVIDIA-Nemotron-3-Nano-30B-A3B-MLX-4bit", "display_name": "Nemotron 3 Nano 30B A3B 4bit", "max_tokens": 262144 }
+        ]
+      },
+      "Alibaba Token Plan": {
+        "api_url": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
+        "available_models": [
+          { "name": "qwen4-max", "display_name": "Qwen4 Max", "max_tokens": 1000000, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } }
+        ]
+      },
+      "Kimi For Coding": {
+        "api_url": "https://api.kimi.ai/coding/v1",
+        "available_models": [
+          { "name": "kimi-for-coding", "display_name": "K2.8 Preview", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "kimi-for-coding-highspeed", "display_name": "K2.7 Code Highspeed", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "k3", "display_name": "K3", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "k3-256k", "display_name": "K3-256k", "max_tokens": 262144, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "k3.1-pro", "display_name": "K3.1 Pro", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } },
+          { "name": "k3.1-pro-highspeed", "display_name": "K3.1 Pro Highspeed (2x cost)", "max_tokens": 1048576, "capabilities": { "tools": true, "images": true, "parallel_tool_calls": false, "prompt_cache_key": false } }
+        ]
+      }
+    }
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": true,
+  "base_keymap": "Zed",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Blade Runner 2049 Dark User Imput",
+  },
+}
