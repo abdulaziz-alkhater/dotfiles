@@ -235,26 +235,18 @@
         }
       }
     },
-    "splash-aldhani": {
-      "name": "Splash (aldhani)",
+    "omlx-aldhani": {
+      "name": "oMLX (aldhani)",
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
         "baseURL": "http://aldhani.mermaid-alnair.ts.net:8000/v1"
       },
       "models": {
         "qwen4-35b-a3b": {
-          "modelID": "mlx-community/Qwen4-35B-A3B-4bit",
-          "name": "Qwen4 35B A3B 4bit (Splash)",
+          "modelID": "mlx-community--Qwen4-35B-A3B-4bit",
+          "name": "Qwen4 35B A3B 4bit (Splash via oMLX)",
           "capabilities": {
             "tools": true,
-            "reasoning": {
-              "supported": true,
-              "effort": [
-                "low",
-                "high",
-                "xhigh"
-              ]
-            },
             "input": [
               "text",
               "image"
