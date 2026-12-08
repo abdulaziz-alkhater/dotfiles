@@ -311,8 +311,7 @@
       "name": "oMLX (terminus)",
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        // Loopback-only bind: oMLX here listens on 127.0.0.1, not the tailnet.
-        "baseURL": "http://localhost:8000/v1"
+        "baseURL": "http://terminus.mermaid-alnair.ts.net:8000/v1"
       },
       "models": {
         "qwen4-35b-a3b": {
