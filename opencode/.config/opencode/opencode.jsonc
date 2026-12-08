@@ -307,6 +307,49 @@
         }
       }
     },
+    "omlx-terminus": {
+      "name": "oMLX (terminus)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        // Loopback-only bind: oMLX here listens on 127.0.0.1, not the tailnet.
+        "baseURL": "http://localhost:8000/v1"
+      },
+      "models": {
+        "qwen4-35b-a3b": {
+          "modelID": "Qwen4-35B-A3B-MLX-4bit",
+          "name": "Qwen4 35B A3B (Splash via oMLX)",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "effort": [
+                "none",
+                "minimal",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        }
+      }
+    },
     "gufo": {
       "name": "Gufo (Trantor)",
       "package": "@opencode/ai/providers/openai-compatible",
