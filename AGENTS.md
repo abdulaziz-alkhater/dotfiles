@@ -12,8 +12,8 @@ macOS-only **dotfiles** repo. It used to be shared with Linux/Omarchy machines; 
 ## What's live on this machine
 
 - `~/.zshrc` → `mac/.zshrc` (Zinit, oh-my-posh `negligible` theme, fzf-tab, eza aliases).
-- `~/.config/` symlinks: `aerospace`, `fastfetch`, `kanata`, `kitty`, `nvim`, `oh-my-posh`, `opencode`, `tmux`, `yazi`, `zed` — note `aerospace`/`kanata` come from the `mac/` package.
-- **OpenCode** (`opencode/.config/opencode/`): `opencode.jsonc` is the effective config (providers on `*.mermaid-alnair.ts.net` Tailscale hosts, GSD MCP server, skills collection); `opencode.json` is an older localhost-only variant. `node_modules/`, `package*.json` are gitignored.
+- `~/.config/` symlinks: `aerospace`, `fastfetch`, `kanata`, `kitty`, `nvim`, `oh-my-posh`, `tmux`, `yazi`, `zed` — note `aerospace`/`kanata` come from the `mac/` package. `opencode` is NOT symlinked into this repo anymore (see below).
+- **OpenCode**: config moved out of this repo on 2026-12-08 into the standalone **`opencode-config`** repo (github: `abdulaziz-alkhater/opencode-config`, private). It is cloned at `~/src/opencode-config` and `~/.config/opencode` symlinks there; it syncs across mac/Linux via git (event-driven watcher + trantor bare remote fan-out). The old `opencode/` package (and its `opencode.json` localhost variant) is gone from this repo — history/backup: `~/backups/opencode-sync-migration-2026-12-08/`.
 
 ## Not deployed here (kept, but dormant)
 
